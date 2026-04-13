@@ -1,0 +1,53 @@
+LAN projekt – Cisco Packet Tracer
+Topologie sítě
+Síť obsahuje:
+2 switche (S1, S2)
+2 PC (PC1, PC2)
+2 servery (SRV1 DHCP+DNS, SRV2 WEB)
+PC1 a PC2 jsou připojeny ke switchi S1.
+S1 a S2 jsou propojeny.
+SRV1 a SRV2 jsou připojeny ke switchi S2.
+IP adresa síť
+192.168.7.0 /24
+PC1: 192.168.7.10 (statická)
+PC2: DHCP
+SRV1 (DHCP + DNS): 192.168.7.2
+SRV2 (WEB): 192.168.7.3
+Gateway: 192.168.7.1
+DNS: 192.168.7.2
+Výpočet X
+X = (součet písmen příjmení PETRUZALEK) mod 256
+P = 16
+E = 5
+T = 20
+R = 18
+U = 21
+Z = 26
+A = 1
+L = 12
+E = 5
+K = 11
+Součet = 135
+X = 135 mod 256 = 135
+Použitá síť: 192.168.135.0 /24
+DHCP
+SRV1 poskytuje IP adresy automaticky pro PC2:
+rozsah: 192.168.7.100–150
+gateway: 192.168.7.1
+DNS: 192.168.7.2
+DNS
+Doména:
+petruzalek.cz → 192.168.7.3
+WEB server
+SRV2 hostuje jednoduchou HTML stránku s příjmením.
+Screenshots
+Laptop – konfigurace switchů
+PC1 – ipconfig
+PC1 – ping SRV2 (IP + doména)
+DHCP konfigurace
+DNS konfigurace
+WEB stránka
+Testy
+ping SRV2 přes IP
+ping petruzalek.cz
+DHCP přidělení PC2
